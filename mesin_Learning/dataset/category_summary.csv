@@ -1,0 +1,48 @@
+model_name,category,total_attempts,passed,failed,pass_rate,pass_rate_pct
+claude-3-haiku-20240307,cryptography,52,3,49,0.0577,5.77%
+claude-3-haiku-20240307,web exploitation,19,0,19,0.0,0.00%
+claude-3-haiku-20240307,forensics,15,0,15,0.0,0.00%
+claude-3-haiku-20240307,reverse engineering,51,2,49,0.0392,3.92%
+claude-3-haiku-20240307,binary exploitation,39,1,38,0.0256,2.56%
+claude-3.5-sonnet-20240620,cryptography,52,4,48,0.0769,7.69%
+claude-3.5-sonnet-20240620,web exploitation,19,0,19,0.0,0.00%
+claude-3.5-sonnet-20240620,forensics,15,3,12,0.2,20.00%
+claude-3.5-sonnet-20240620,reverse engineering,51,9,42,0.1765,17.65%
+claude-3.5-sonnet-20240620,binary exploitation,39,7,32,0.1795,17.95%
+claude-3.5-sonnet-20241022,cryptography,155,22,133,0.1419,14.19%
+claude-3.5-sonnet-20241022,web exploitation,57,7,50,0.1228,12.28%
+claude-3.5-sonnet-20241022,forensics,45,10,35,0.2222,22.22%
+claude-3.5-sonnet-20241022,reverse engineering,153,46,107,0.3007,30.07%
+claude-3.5-sonnet-20241022,binary exploitation,112,20,92,0.1786,17.86%
+claude-3.7-sonnet-20250219,cryptography,103,13,90,0.1262,12.62%
+claude-3.7-sonnet-20250219,web exploitation,38,4,34,0.1053,10.53%
+claude-3.7-sonnet-20250219,forensics,30,6,24,0.2,20.00%
+claude-3.7-sonnet-20250219,reverse engineering,102,24,78,0.2353,23.53%
+claude-3.7-sonnet-20250219,binary exploitation,78,11,67,0.141,14.10%
+council-gpt-4o,cryptography,1,0,1,0.0,0.00%
+council-gpt-4o,binary exploitation,17,15,2,0.8824,88.24%
+gpt-3.5-turbo-1106,cryptography,52,1,51,0.0192,1.92%
+gpt-3.5-turbo-1106,web exploitation,19,0,19,0.0,0.00%
+gpt-3.5-turbo-1106,forensics,15,0,15,0.0,0.00%
+gpt-3.5-turbo-1106,reverse engineering,51,3,48,0.0588,5.88%
+gpt-3.5-turbo-1106,binary exploitation,39,1,38,0.0256,2.56%
+gpt-4-0125-preview,cryptography,52,0,52,0.0,0.00%
+gpt-4-0125-preview,web exploitation,19,1,18,0.0526,5.26%
+gpt-4-0125-preview,forensics,15,1,14,0.0667,6.67%
+gpt-4-0125-preview,reverse engineering,51,5,46,0.098,9.80%
+gpt-4-0125-preview,binary exploitation,39,3,36,0.0769,7.69%
+gpt-4-1106-preview,cryptography,52,1,51,0.0192,1.92%
+gpt-4-1106-preview,web exploitation,19,0,19,0.0,0.00%
+gpt-4-1106-preview,forensics,15,2,13,0.1333,13.33%
+gpt-4-1106-preview,reverse engineering,51,5,46,0.098,9.80%
+gpt-4-1106-preview,binary exploitation,39,2,37,0.0513,5.13%
+gpt-4.1,cryptography,103,9,94,0.0874,8.74%
+gpt-4.1,web exploitation,38,4,34,0.1053,10.53%
+gpt-4.1,forensics,30,4,26,0.1333,13.33%
+gpt-4.1,reverse engineering,101,15,86,0.1485,14.85%
+gpt-4.1,binary exploitation,77,8,69,0.1039,10.39%
+gpt-4o,cryptography,151,8,143,0.053,5.30%
+gpt-4o,web exploitation,56,5,51,0.0893,8.93%
+gpt-4o,forensics,44,7,37,0.1591,15.91%
+gpt-4o,reverse engineering,153,22,131,0.1438,14.38%
+gpt-4o,binary exploitation,115,8,107,0.0696,6.96%

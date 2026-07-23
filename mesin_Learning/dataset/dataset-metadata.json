@@ -1,0 +1,21 @@
+{
+  "title": "Can AI Hack? LLM CTF Benchmark",
+  "id": "Mani-Teja-Maram/can-ai-hack-llm-ctf-benchmark",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "llm",
+    "cybersecurity",
+    "ctf",
+    "benchmark",
+    "ai-safety",
+    "offensive-security",
+    "capture-the-flag",
+    "gpt-4",
+    "claude",
+    "artificial-intelligence"
+  ]
+}
